@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+.idea/
+.vscode/
+.env
+wp-config.php
+service-account*.json
+*-key.json
